@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="244" viewBox="0 0 630 244" role="img">
   <style>
     @font-face {
       font-family: 'JetBrains Mono';
@@ -43,33 +43,33 @@
       
     </style>
   
-      <rect x="0.75" y="0.75" width="628.5" height="218.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+      <rect x="0.75" y="0.75" width="628.5" height="242.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
       
     <g class="fade-in" style="animation-delay:0.38s">
-      <rect x="28" y="26" width="14" height="14" rx="3.5" fill="#E1141A"/>
-      <text x="52" y="38.5" font-size="16" font-weight="700" fill="#1E0B0C">n8n-heroku</text>
-      <line x1="28" y1="56" x2="602" y2="56" stroke="#EAD3CC" stroke-width="1"/>
-      <text x="28" y="92" font-size="14" fill="#7A5E5A">Self-hosted n8n deployment pipeline for AI workflow</text>
-      <text x="28" y="116" font-size="14" fill="#7A5E5A">orchestration.</text>
-      <rect x="28" y="172" width="12" height="12" rx="3" fill="#9A0B10"/>
-      <text x="48" y="182" font-size="13" font-weight="700" fill="#1E0B0C">Shell</text>
-      <text x="602" y="182" text-anchor="end" font-size="13" font-weight="700" fill="#E1141A">open -&gt;</text>
+      <rect x="28" y="27" width="14" height="14" rx="3.5" fill="#E1141A"/>
+      <text x="52" y="40" font-size="19.5" font-weight="700" fill="#1E0B0C">n8n-heroku</text>
+      <line x1="28" y1="58" x2="602" y2="58" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="28" y="94" font-size="17.5" fill="#7A5E5A">Self-hosted n8n deployment pipeline for AI</text>
+      <text x="28" y="121" font-size="17.5" fill="#7A5E5A">workflow orchestration.</text>
+      <rect x="28" y="194" width="13" height="13" rx="3" fill="#9A0B10"/>
+      <text x="49" y="206" font-size="16" font-weight="700" fill="#1E0B0C">Shell</text>
+      <text x="602" y="206" text-anchor="end" font-size="15.5" font-weight="700" fill="#E1141A">open -&gt;</text>
     </g>
-    <rect class="sq-pop" x="530" y="28" width="10" height="10" rx="2.5" fill="#9A0B10" style="animation-delay:0.40s"/><rect class="sq-pop" x="544" y="28" width="10" height="10" rx="2.5" fill="#F7C6BF" style="animation-delay:0.46s"/><rect class="sq-pop" x="558" y="28" width="10" height="10" rx="2.5" fill="#F08A80" style="animation-delay:0.52s"/><rect class="sq-pop" x="572" y="28" width="10" height="10" rx="2.5" fill="#E1141A" style="animation-delay:0.58s"/><rect class="sq-pop" x="586" y="28" width="10" height="10" rx="2.5" fill="#9A0B10" style="animation-delay:0.64s"/>
+    <rect class="sq-pop" x="532" y="29" width="10" height="10" rx="2.5" fill="#9A0B10" style="animation-delay:0.40s"/><rect class="sq-pop" x="546" y="29" width="10" height="10" rx="2.5" fill="#F7C6BF" style="animation-delay:0.46s"/><rect class="sq-pop" x="560" y="29" width="10" height="10" rx="2.5" fill="#F08A80" style="animation-delay:0.52s"/><rect class="sq-pop" x="574" y="29" width="10" height="10" rx="2.5" fill="#E1141A" style="animation-delay:0.58s"/><rect class="sq-pop" x="588" y="29" width="10" height="10" rx="2.5" fill="#9A0B10" style="animation-delay:0.64s"/>
     
         <g class="fade-in" style="animation-delay:0.28s">
-          <rect x="160" y="166" width="43.4" height="24" rx="6" fill="#F3E6DE" stroke="#E2C6BE" stroke-width="1"/>
-          <text x="181.7" y="182" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">n8n</text>
+          <rect x="166" y="186" width="47" height="28" rx="6" fill="#F3E6DE" stroke="#E2C6BE" stroke-width="1"/>
+          <text x="189.5" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#7A5E5A">n8n</text>
         </g>
       
         <g class="fade-in" style="animation-delay:0.36s">
-          <rect x="211.4" y="166" width="66.8" height="24" rx="6" fill="#F3E6DE" stroke="#E2C6BE" stroke-width="1"/>
-          <text x="244.8" y="182" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">Docker</text>
+          <rect x="221" y="186" width="74" height="28" rx="6" fill="#F3E6DE" stroke="#E2C6BE" stroke-width="1"/>
+          <text x="258" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#7A5E5A">Docker</text>
         </g>
       
         <g class="fade-in" style="animation-delay:0.44s">
-          <rect x="286.2" y="166" width="98" height="24" rx="6" fill="#F3E6DE" stroke="#E2C6BE" stroke-width="1"/>
-          <text x="335.2" y="182" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7A5E5A">Automation</text>
+          <rect x="303" y="186" width="110" height="28" rx="6" fill="#F3E6DE" stroke="#E2C6BE" stroke-width="1"/>
+          <text x="358" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#7A5E5A">Automation</text>
         </g>
       
   

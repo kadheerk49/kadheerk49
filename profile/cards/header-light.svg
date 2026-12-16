@@ -3068,10 +3068,10 @@
       <rect class="name-empty" x="1218" y="200" width="13" height="13" rx="2.5" fill="#F1E2DD" style="animation-delay:1.64s"/>
     </g>
     <g class="fade-in" style="animation-delay: 0.85s">
-      <text x="434" y="270" font-size="18.5" font-weight="700" fill="#1E0B0C">AI Agents, Data Pipelines &amp; Intelligent Automation</text>
-      <g transform="translate(434, 292)">
-        <rect width="10" height="10" rx="2.5" y="3" fill="#E1141A"/>
-        <text x="18" y="13" font-size="14" fill="#7A5E5A">Tamil Nadu, India · @kadheerk49</text>
+      <text x="434" y="270" font-size="22.5" font-weight="700" fill="#1E0B0C">AI Agents, Data Pipelines &amp; Intelligent Automation</text>
+      <g transform="translate(434, 294)">
+        <rect width="12" height="12" rx="3" y="3" fill="#E1141A"/>
+        <text x="20" y="14.5" font-size="17.5" fill="#7A5E5A">Tamil Nadu, India · @kadheerk49</text>
       </g>
     </g>
   

@@ -317,7 +317,7 @@ function buildAvatarShades(palette) {
     mixHex(sq[2], sq[3], 0.55),
     sq[3],
     sq[4],
-    mixHex(sq[4], '#FBF3EC', 0.22),
+    mixHex(sq[4], '#FBF3EC', 0.24),
   ];
 }
 
@@ -503,13 +503,13 @@ function sampleBadge(x, y, palette) {
 
 function cardHeaderBar(title, subtitle, width, palette, showSample = false) {
   const badge = showSample ? sampleBadge(width - 128, 22, palette) : '';
-  const titleX = 50;
-  const cmdX = titleX + title.length * 9 + 18;
+  const titleX = 52;
+  const cmdX = titleX + title.length * 11.4 + 18;
   return `
     <g class="fade-in" style="animation-delay: 0.05s">
-      <rect x="30" y="27" width="11" height="11" rx="2.5" fill="${palette.accent}"/>
-      <text x="${titleX}" y="37" font-size="14" font-weight="700" fill="${palette.text}">${escapeXml(title)}</text>
-      ${subtitle ? `<text x="${cmdX}" y="37" font-size="12.5" fill="${palette.secondary}">${escapeXml(subtitle)}</text>` : ''}
+      <rect x="30" y="25" width="13" height="13" rx="3" fill="${palette.accent}"/>
+      <text x="${titleX}" y="38" font-size="18.5" font-weight="700" fill="${palette.text}">${escapeXml(title)}</text>
+      ${subtitle ? `<text x="${cmdX}" y="38" font-size="15.5" fill="${palette.secondary}">${escapeXml(subtitle)}</text>` : ''}
       ${badge}
     </g>
   `;
@@ -666,10 +666,10 @@ function renderHeaderCard(config, palette, avatarPixels) {
       ${nameSquares.join('\n      ')}
     </g>
     <g class="fade-in" style="animation-delay: 0.85s">
-      <text x="${gridOriginX}" y="${infoY}" font-size="18.5" font-weight="700" fill="${palette.text}">${escapeXml(config.role || '')}</text>
-      <g transform="translate(${gridOriginX}, ${infoY + 22})">
-        <rect width="10" height="10" rx="2.5" y="3" fill="${palette.accent}"/>
-        <text x="18" y="13" font-size="14" fill="${palette.secondary}">${escapeXml(config.location)} · @${escapeXml(config.username)}</text>
+      <text x="${gridOriginX}" y="${infoY}" font-size="22.5" font-weight="700" fill="${palette.text}">${escapeXml(config.role || '')}</text>
+      <g transform="translate(${gridOriginX}, ${infoY + 24})">
+        <rect width="12" height="12" rx="3" y="3" fill="${palette.accent}"/>
+        <text x="20" y="14.5" font-size="17.5" fill="${palette.secondary}">${escapeXml(config.location)} · @${escapeXml(config.username)}</text>
       </g>
     </g>
   `;
@@ -677,13 +677,13 @@ function renderHeaderCard(config, palette, avatarPixels) {
   return baseCardShell(W, H, palette, extraCss, body);
 }
 
-// 2. ABOUT CARD (1280 x 308)
+// 2. ABOUT CARD (1280 x 336)
 function renderAboutCard(config, palette) {
   const W = 1280;
   const rows = config.about ?? [];
-  const rowGap = 50;
-  const startY = 80;
-  const H = Math.max(250, startY + rows.length * rowGap + 24);
+  const rowGap = 58;
+  const startY = 86;
+  const H = Math.max(270, startY + rows.length * rowGap + 24);
   const lineTop = startY + 8;
   const lineBottom = startY + (rows.length - 1) * rowGap + 8;
   const lineLen = Math.max(10, lineBottom - lineTop);
@@ -707,22 +707,22 @@ function renderAboutCard(config, palette) {
       const delay = (0.2 + idx * 0.28).toFixed(2);
       const hash = shortHash(`${item.date}:${item.message}`);
       const isHead = idx === 0;
-      const msgX = isHead ? 290 : 162;
+      const msgX = isHead ? 326 : 168;
       const node = isHead
-        ? `<rect class="sq-pop" x="50" y="${y + 2}" width="12" height="12" rx="3" fill="${palette.card}" stroke="${palette.accent}" stroke-width="2.5" style="animation-delay:${delay}s"/>`
-        : `<rect class="sq-pop" x="50" y="${y + 2}" width="12" height="12" rx="3" fill="${palette.accent}" style="animation-delay:${delay}s"/>`;
+        ? `<rect class="sq-pop" x="49" y="${y + 1}" width="14" height="14" rx="3.5" fill="${palette.card}" stroke="${palette.accent}" stroke-width="2.5" style="animation-delay:${delay}s"/>`
+        : `<rect class="sq-pop" x="49" y="${y + 1}" width="14" height="14" rx="3.5" fill="${palette.accent}" style="animation-delay:${delay}s"/>`;
       return `
         <g>
           ${node}
           <g class="fade-in" style="animation-delay:${delay}s">
-            <text x="82" y="${y + 13}" font-size="14" fill="${palette.secondary}">${hash}</text>
+            <text x="82" y="${y + 14}" font-size="17" fill="${palette.secondary}">${hash}</text>
             ${
               isHead
-                ? `<text x="156" y="${y + 13}" font-size="14" font-weight="700" fill="${palette.accent}">(HEAD -&gt; main)</text>`
+                ? `<text x="166" y="${y + 14}" font-size="17" font-weight="700" fill="${palette.accent}">(HEAD -&gt; main)</text>`
                 : ''
             }
-            <text x="${msgX}" y="${y + 13}" font-size="14.5" fill="${palette.text}">${escapeXml(item.message)}</text>
-            <text x="${W - 36}" y="${y + 13}" text-anchor="end" font-size="13" fill="${palette.secondary}">${escapeXml(item.date)}</text>
+            <text x="${msgX}" y="${y + 14}" font-size="18.5" fill="${palette.text}">${escapeXml(item.message)}</text>
+            <text x="${W - 34}" y="${y + 14}" text-anchor="end" font-size="16" fill="${palette.secondary}">${escapeXml(item.date)}</text>
           </g>
         </g>
       `;
@@ -738,17 +738,17 @@ function renderAboutCard(config, palette) {
   return baseCardShell(W, H, palette, extraCss, body);
 }
 
-// 3. STACK CARD (1280 x 356)
+// 3. STACK CARD (1280 x 374)
 function renderStackCard(config, palette) {
   const W = 1280;
   const tools = (config.stack ?? []).slice(0, 16);
   const cols = 8;
   const rows = Math.ceil(tools.length / cols);
   const tileW = 136;
-  const tileH = 112;
+  const tileH = 120;
   const gap = 14;
   const marginX = (W - (cols * tileW + (cols - 1) * gap)) / 2;
-  const startY = 72;
+  const startY = 76;
   const H = startY + rows * tileH + (rows - 1) * gap + 28;
 
   const extraCss = `
@@ -774,8 +774,8 @@ function renderStackCard(config, palette) {
       return `
         <g class="tile-flip" style="animation-delay:${delay}s">
           <rect x="${x}" y="${y}" width="${tileW}" height="${tileH}" rx="12" fill="${palette.chipBg}" stroke="${palette.border}" stroke-width="1.2"/>
-          ${renderIconSvg(tool.icon || tool.name, x + tileW / 2 - 19, y + 22, 38, palette)}
-          <text x="${x + tileW / 2}" y="${y + 88}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${palette.text}">${escapeXml(tool.name)}</text>
+          ${renderIconSvg(tool.icon || tool.name, x + tileW / 2 - 20, y + 22, 40, palette)}
+          <text x="${x + tileW / 2}" y="${y + 95}" text-anchor="middle" font-size="15.5" font-weight="700" fill="${palette.text}">${escapeXml(tool.name)}</text>
         </g>
       `;
     })
@@ -789,10 +789,10 @@ function renderStackCard(config, palette) {
   return baseCardShell(W, H, palette, extraCss, body);
 }
 
-// 4. STATS CARD (630 x 380)
+// 4. STATS CARD (630 x 390)
 function renderStatsCard(data, palette) {
   const W = 630;
-  const H = 380;
+  const H = 390;
   const stats = data.stats;
   const metrics = [
     { label: 'Commits', value: stats.commits },
@@ -803,10 +803,10 @@ function renderStatsCard(data, palette) {
   ];
 
   const maxBlocks = 10;
-  const colW = 86;
-  const colGap = 28;
+  const colW = 88;
+  const colGap = 26;
   const startX = (W - (metrics.length * colW + (metrics.length - 1) * colGap)) / 2;
-  const baseBottomY = 324;
+  const baseBottomY = 330;
   const blockH = 16;
   const blockGap = 4;
 
@@ -838,22 +838,22 @@ function renderStatsCard(data, palette) {
           const shadeIdx = m.value <= 0 ? 0 : Math.min(4, Math.floor((b / maxBlocks) * 3) + 2);
           const delay = (0.15 + colIdx * 0.14 + b * 0.08).toFixed(2);
           blocks.push(
-            `<rect class="block-drop" x="${x + 11}" y="${y}" width="64" height="${blockH}" rx="4" fill="${palette.squares[shadeIdx]}" style="animation-delay:${delay}s"/>`,
+            `<rect class="block-drop" x="${x + 12}" y="${y}" width="64" height="${blockH}" rx="4" fill="${palette.squares[shadeIdx]}" style="animation-delay:${delay}s"/>`,
           );
         } else {
           blocks.push(
-            `<rect x="${x + 11}" y="${y}" width="64" height="${blockH}" rx="4" fill="${palette.empty}" opacity="0.28"/>`,
+            `<rect x="${x + 12}" y="${y}" width="64" height="${blockH}" rx="4" fill="${palette.empty}" opacity="0.28"/>`,
           );
         }
       }
 
-      const topY = baseBottomY - count * (blockH + blockGap) - 10;
+      const topY = baseBottomY - count * (blockH + blockGap) - 12;
       const valDelay = (0.25 + colIdx * 0.14 + count * 0.08).toFixed(2);
       return `
         <g>
           ${blocks.join('\n          ')}
-          <text class="fade-in" x="${x + colW / 2}" y="${topY}" text-anchor="middle" font-size="17" font-weight="700" fill="${palette.text}" style="animation-delay:${valDelay}s">${m.value}</text>
-          <text x="${x + colW / 2}" y="${baseBottomY + 22}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${palette.secondary}">${m.label}</text>
+          <text class="fade-in" x="${x + colW / 2}" y="${topY}" text-anchor="middle" font-size="22" font-weight="700" fill="${palette.text}" style="animation-delay:${valDelay}s">${m.value}</text>
+          <text x="${x + colW / 2}" y="${baseBottomY + 26}" text-anchor="middle" font-size="16" font-weight="700" fill="${palette.secondary}">${m.label}</text>
         </g>
       `;
     })
@@ -900,7 +900,7 @@ function allocate100Squares(languages) {
 
 function renderLanguagesCard(data, palette) {
   const W = 630;
-  const H = 380;
+  const H = 390;
   const allocated = allocate100Squares(data.languages ?? []);
 
   // Distinct shades from the red palette per rank
@@ -916,8 +916,8 @@ function renderLanguagesCard(data, palette) {
   }
   while (gridCells.length < 100) gridCells.push(palette.empty);
 
-  const gridX = 36;
-  const gridY = 82;
+  const gridX = 34;
+  const gridY = 88;
   const pitch = 25;
   const sq = 21;
 
@@ -933,20 +933,20 @@ function renderLanguagesCard(data, palette) {
     })
     .join('\n');
 
-  const legendX = 316;
+  const legendX = 310;
   const legendY = 98;
   const legendSvg = allocated
     .map((item, idx) => {
-      const y = legendY + idx * 46;
+      const y = legendY + idx * 48;
       const color = rankColors[idx % rankColors.length];
       const delay = (0.25 + idx * 0.16).toFixed(2);
       return `
         <g class="fade-in" style="animation-delay:${delay}s">
           <rect x="${legendX}" y="${y}" width="18" height="18" rx="4" fill="${color}"/>
-          <text x="${legendX + 28}" y="${y + 14}" font-size="14.5" font-weight="700" fill="${palette.text}">${escapeXml(item.name)}</text>
-          <text x="${W - 36}" y="${y + 14}" text-anchor="end" font-size="14" font-weight="700" fill="${palette.secondary}">${item.percentage.toFixed(1)}%</text>
-          <rect x="${legendX + 28}" y="${y + 24}" width="${W - 36 - (legendX + 28)}" height="4" rx="2" fill="${palette.empty}" opacity="0.45"/>
-          <rect x="${legendX + 28}" y="${y + 24}" width="${Math.max(4, ((W - 36 - (legendX + 28)) * item.count) / 100).toFixed(1)}" height="4" rx="2" fill="${color}"/>
+          <text x="${legendX + 28}" y="${y + 15}" font-size="18.5" font-weight="700" fill="${palette.text}">${escapeXml(item.name)}</text>
+          <text x="${W - 34}" y="${y + 15}" text-anchor="end" font-size="17" font-weight="700" fill="${palette.secondary}">${item.percentage.toFixed(1)}%</text>
+          <rect x="${legendX + 28}" y="${y + 27}" width="${W - 34 - (legendX + 28)}" height="5" rx="2.5" fill="${palette.empty}" opacity="0.45"/>
+          <rect x="${legendX + 28}" y="${y + 27}" width="${Math.max(5, ((W - 34 - (legendX + 28)) * item.count) / 100).toFixed(1)}" height="5" rx="2.5" fill="${color}"/>
         </g>
       `;
     })
@@ -961,10 +961,10 @@ function renderLanguagesCard(data, palette) {
   return baseCardShell(W, H, palette, '', body);
 }
 
-// 6. STREAK CARD (1280 x 330)
+// 6. STREAK CARD (1280 x 342)
 function renderStreakCard(data, palette) {
   const W = 1280;
-  const H = 320;
+  const H = 342;
   const weeks = (data.calendar?.weeks ?? []).slice(-53);
   const streak = data.streak ?? {};
   const longestStart = streak.longestStart;
@@ -978,10 +978,10 @@ function renderStreakCard(data, palette) {
     FOURTH_QUARTILE: 4,
   };
 
-  const graphX = 36;
-  const graphY = 104;
-  const pitch = 16;
-  const sq = 12.5;
+  const graphX = 34;
+  const graphY = 108;
+  const pitch = 15.5;
+  const sq = 12;
   const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const monthLabels = [];
   let lastMonth = -1;
@@ -996,7 +996,7 @@ function renderStreakCard(data, palette) {
       if (m !== lastMonth && wIdx < weeks.length - 2) {
         lastMonth = m;
         monthLabels.push(
-          `<text x="${graphX + wIdx * pitch}" y="${graphY - 12}" font-size="11" fill="${palette.secondary}">${months[m]}</text>`,
+          `<text x="${graphX + wIdx * pitch}" y="${graphY - 12}" font-size="13.5" fill="${palette.secondary}">${months[m]}</text>`,
         );
       }
     }
@@ -1027,8 +1027,8 @@ function renderStreakCard(data, palette) {
     }
   });
 
-  const panelX = 918;
-  const panelW = W - panelX - 34;
+  const panelX = 884;
+  const panelW = W - panelX - 32;
   const statBoxes = [
     {
       title: 'Total Contributions',
@@ -1069,32 +1069,32 @@ function renderStreakCard(data, palette) {
 
   const panelsSvg = statBoxes
     .map((box, idx) => {
-      const y = 74 + idx * 74;
+      const y = 76 + idx * 80;
       const delay = (0.35 + idx * 0.22).toFixed(2);
       return `
         <g class="fade-in" style="animation-delay:${delay}s">
-          <rect x="${panelX}" y="${y}" width="${panelW}" height="64" rx="10" fill="${palette.chipBg}" stroke="${box.highlight ? palette.accent : palette.border}" stroke-width="${box.highlight ? 1.5 : 1}"/>
-          <text x="${panelX + 16}" y="${y + 22}" font-size="11.5" font-weight="700" fill="${box.highlight ? palette.accent : palette.secondary}">${escapeXml(box.title)}</text>
-          <text x="${panelX + 16}" y="${y + 44}" font-size="18" font-weight="700" fill="${palette.text}">${escapeXml(box.value)}</text>
-          <text x="${panelX + panelW - 14}" y="${y + 43}" text-anchor="end" font-size="10.5" fill="${palette.secondary}">${escapeXml(box.sub)}</text>
+          <rect x="${panelX}" y="${y}" width="${panelW}" height="70" rx="10" fill="${palette.chipBg}" stroke="${box.highlight ? palette.accent : palette.border}" stroke-width="${box.highlight ? 1.5 : 1}"/>
+          <text x="${panelX + 16}" y="${y + 24}" font-size="14" font-weight="700" fill="${box.highlight ? palette.accent : palette.secondary}">${escapeXml(box.title)}</text>
+          <text x="${panelX + 16}" y="${y + 52}" font-size="22.5" font-weight="700" fill="${palette.text}">${escapeXml(box.value)}</text>
+          <text x="${panelX + panelW - 14}" y="${y + 50}" text-anchor="end" font-size="13" fill="${palette.secondary}">${escapeXml(box.sub)}</text>
         </g>
       `;
     })
     .join('\n');
 
-  const legendY = graphY + 7 * pitch + 24;
+  const legendY = graphY + 7 * pitch + 28;
   const legendSvg = `
     <g class="fade-in" style="animation-delay:0.4s">
-      <text x="${graphX}" y="${legendY}" font-size="11" fill="${palette.secondary}">Less</text>
+      <text x="${graphX}" y="${legendY}" font-size="14" fill="${palette.secondary}">Less</text>
       ${palette.squares
         .map(
           (c, i) =>
-            `<rect x="${graphX + 34 + i * 16}" y="${legendY - 10}" width="12" height="12" rx="2.5" fill="${c}"/>`,
+            `<rect x="${graphX + 42 + i * 17}" y="${legendY - 12}" width="13" height="13" rx="2.5" fill="${c}"/>`,
         )
         .join('')}
-      <text x="${graphX + 120}" y="${legendY}" font-size="11" fill="${palette.secondary}">More</text>
-      <rect x="${graphX + 178}" y="${legendY - 10}" width="12" height="12" rx="2.5" fill="${palette.accentStrong}" stroke="${palette.text}" stroke-width="1"/>
-      <text x="${graphX + 196}" y="${legendY}" font-size="11" fill="${palette.text}">Longest streak</text>
+      <text x="${graphX + 132}" y="${legendY}" font-size="14" fill="${palette.secondary}">More</text>
+      <rect x="${graphX + 194}" y="${legendY - 12}" width="13" height="13" rx="2.5" fill="${palette.accentStrong}" stroke="${palette.text}" stroke-width="1"/>
+      <text x="${graphX + 214}" y="${legendY}" font-size="14" fill="${palette.text}">Longest streak</text>
     </g>
   `;
 
@@ -1109,49 +1109,49 @@ function renderStreakCard(data, palette) {
   return baseCardShell(W, H, palette, extraCss, body);
 }
 
-// 7A. PROJECTS HEADING CARD (1280 x 84)
+// 7A. PROJECTS HEADING CARD (1280 x 86)
 function renderProjectsHeadingCard(config, palette) {
   const W = 1280;
-  const H = 84;
+  const H = 86;
   const squares = Array.from({ length: 8 }, (_, i) => {
     const x = W - 32 - (8 - i) * 16;
     const delay = (0.1 + i * 0.08).toFixed(2);
-    return `<rect class="sq-pop" x="${x}" y="35" width="12" height="12" rx="2.5" fill="${palette.squares[(i % 4) + 1]}" style="animation-delay:${delay}s"/>`;
+    return `<rect class="sq-pop" x="${x}" y="36" width="12" height="12" rx="2.5" fill="${palette.squares[(i % 4) + 1]}" style="animation-delay:${delay}s"/>`;
   }).join('');
 
   const body = `
     <g class="fade-in" style="animation-delay:0.05s">
-      <rect x="30" y="34" width="11" height="11" rx="2.5" fill="${palette.accent}"/>
-      <text x="50" y="45" font-size="14" font-weight="700" fill="${palette.text}">projects</text>
-      <text x="132" y="45" font-size="12.5" fill="${palette.secondary}">ls ~/projects (${(config.projects ?? []).length})</text>
+      <rect x="30" y="34" width="13" height="13" rx="3" fill="${palette.accent}"/>
+      <text x="52" y="47" font-size="18.5" font-weight="700" fill="${palette.text}">projects</text>
+      <text x="160" y="47" font-size="15.5" fill="${palette.secondary}">ls ~/projects (${(config.projects ?? []).length})</text>
     </g>
     ${squares}
   `;
   return baseCardShell(W, H, palette, '', body);
 }
 
-// 7B. PROJECT CARD (630 x 220)
+// 7B. PROJECT CARD (630 x 244)
 function renderProjectCard(project, index, palette) {
   const W = 630;
-  const H = 220;
-  const descLines = wrapText(project.description || '', 54).slice(0, 2);
+  const H = 244;
+  const descLines = wrapText(project.description || '', 44).slice(0, 3);
   const accentRow = Array.from({ length: 5 }, (_, i) => {
     const delay = (0.1 + index * 0.1 + i * 0.06).toFixed(2);
-    return `<rect class="sq-pop" x="${W - 30 - (5 - i) * 14}" y="28" width="10" height="10" rx="2.5" fill="${palette.squares[(i + index) % 4 + 1]}" style="animation-delay:${delay}s"/>`;
+    return `<rect class="sq-pop" x="${W - 28 - (5 - i) * 14}" y="29" width="10" height="10" rx="2.5" fill="${palette.squares[(i + index) % 4 + 1]}" style="animation-delay:${delay}s"/>`;
   }).join('');
 
-  let tagX = 160;
+  let tagX = 166;
   const tagsSvg = (project.tags ?? [])
     .slice(0, 3)
     .map((tag, tIdx) => {
-      const tagW = tag.length * 7.8 + 20;
+      const tagW = tag.length * 9 + 20;
       const x = tagX;
       tagX += tagW + 8;
       const delay = (0.28 + tIdx * 0.08).toFixed(2);
       return `
         <g class="fade-in" style="animation-delay:${delay}s">
-          <rect x="${x}" y="166" width="${tagW}" height="24" rx="6" fill="${palette.chipBg}" stroke="${palette.chipBorder}" stroke-width="1"/>
-          <text x="${x + tagW / 2}" y="182" text-anchor="middle" font-size="11.5" font-weight="700" fill="${palette.secondary}">${escapeXml(tag)}</text>
+          <rect x="${x}" y="186" width="${tagW}" height="28" rx="6" fill="${palette.chipBg}" stroke="${palette.chipBorder}" stroke-width="1"/>
+          <text x="${x + tagW / 2}" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="${palette.secondary}">${escapeXml(tag)}</text>
         </g>
       `;
     })
@@ -1159,18 +1159,18 @@ function renderProjectCard(project, index, palette) {
 
   const body = `
     <g class="fade-in" style="animation-delay:${(0.08 + index * 0.1).toFixed(2)}s">
-      <rect x="28" y="26" width="14" height="14" rx="3.5" fill="${palette.accent}"/>
-      <text x="52" y="38.5" font-size="16" font-weight="700" fill="${palette.text}">${escapeXml(project.name)}</text>
-      <line x1="28" y1="56" x2="${W - 28}" y2="56" stroke="${palette.border}" stroke-width="1"/>
+      <rect x="28" y="27" width="14" height="14" rx="3.5" fill="${palette.accent}"/>
+      <text x="52" y="40" font-size="19.5" font-weight="700" fill="${palette.text}">${escapeXml(project.name)}</text>
+      <line x1="28" y1="58" x2="${W - 28}" y2="58" stroke="${palette.border}" stroke-width="1"/>
       ${descLines
         .map(
           (line, idx) =>
-            `<text x="28" y="${92 + idx * 24}" font-size="14" fill="${palette.secondary}">${escapeXml(line)}</text>`,
+            `<text x="28" y="${94 + idx * 27}" font-size="17.5" fill="${palette.secondary}">${escapeXml(line)}</text>`,
         )
         .join('\n      ')}
-      <rect x="28" y="172" width="12" height="12" rx="3" fill="${palette.accentStrong}"/>
-      <text x="48" y="182" font-size="13" font-weight="700" fill="${palette.text}">${escapeXml(project.language)}</text>
-      <text x="${W - 28}" y="182" text-anchor="end" font-size="13" font-weight="700" fill="${palette.accent}">open -&gt;</text>
+      <rect x="28" y="194" width="13" height="13" rx="3" fill="${palette.accentStrong}"/>
+      <text x="49" y="206" font-size="16" font-weight="700" fill="${palette.text}">${escapeXml(project.language)}</text>
+      <text x="${W - 28}" y="206" text-anchor="end" font-size="15.5" font-weight="700" fill="${palette.accent}">open -&gt;</text>
     </g>
     ${accentRow}
     ${tagsSvg}
@@ -1179,26 +1179,28 @@ function renderProjectCard(project, index, palette) {
   return baseCardShell(W, H, palette, '', body);
 }
 
-// 8. LINK CARD (302 x 86)
+// 8. LINK CARD (302 x 96)
 function renderLinkCard(link, index, palette) {
   const W = 302;
-  const H = 86;
+  const H = 96;
   const squares = Array.from({ length: 4 }, (_, i) => {
-    const x = W - 24 - (4 - i) * 12;
+    const x = W - 22 - (4 - i) * 12;
     const delay = (0.1 + index * 0.08 + i * 0.06).toFixed(2);
-    return `<rect class="sq-pop" x="${x}" y="38" width="9" height="9" rx="2" fill="${palette.squares[i + 1]}" style="animation-delay:${delay}s"/>`;
+    return `<rect class="sq-pop" x="${x}" y="26" width="9" height="9" rx="2" fill="${palette.squares[i + 1]}" style="animation-delay:${delay}s"/>`;
   }).join('');
 
-  const sub = link.url.startsWith('mailto:')
-    ? link.url.slice(7)
-    : link.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').slice(0, 24);
+  const sub = (
+    link.url.startsWith('mailto:')
+      ? link.url.slice(7)
+      : link.url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')
+  ).slice(0, 21);
 
   const body = `
     <g class="fade-in" style="animation-delay:${(0.06 + index * 0.08).toFixed(2)}s">
-      <rect x="18" y="21" width="44" height="44" rx="10" fill="${palette.chipBg}" stroke="${palette.chipBorder}" stroke-width="1"/>
-      ${renderIconSvg(link.icon || link.label, 28, 31, 24, palette)}
-      <text x="76" y="40" font-size="15.5" font-weight="700" fill="${palette.text}">${escapeXml(link.label)}</text>
-      <text x="76" y="59" font-size="11" fill="${palette.secondary}">${escapeXml(sub)}</text>
+      <rect x="16" y="24" width="48" height="48" rx="10" fill="${palette.chipBg}" stroke="${palette.chipBorder}" stroke-width="1"/>
+      ${renderIconSvg(link.icon || link.label, 27, 35, 26, palette)}
+      <text x="76" y="45" font-size="19" font-weight="700" fill="${palette.text}">${escapeXml(link.label)}</text>
+      <text x="76" y="68" font-size="13.5" fill="${palette.secondary}">${escapeXml(sub)}</text>
     </g>
     ${squares}
   `;
@@ -1206,13 +1208,13 @@ function renderLinkCard(link, index, palette) {
   return baseCardShell(W, H, palette, '', body);
 }
 
-// 9. FOOTER CARD (1280 x 154)
+// 9. FOOTER CARD (1280 x 164)
 function renderFooterCard(config, palette) {
   const W = 1280;
-  const H = 154;
+  const H = 164;
   const totalSquares = 44;
   const barX = 32;
-  const barY = 66;
+  const barY = 70;
   const pitch = (W - 64) / totalSquares;
   const sq = Math.floor(pitch) - 4;
 
@@ -1228,15 +1230,15 @@ function renderFooterCard(config, palette) {
 
   const body = `
     <g class="fade-in" style="animation-delay:0.06s">
-      <rect x="32" y="28" width="12" height="12" rx="3" fill="${palette.accent}"/>
-      <text x="54" y="39" font-size="15" font-weight="700" fill="${palette.text}">$ git push origin main</text>
-      <text x="${W - 32}" y="39" text-anchor="end" font-size="12.5" fill="${palette.secondary}">@${escapeXml(config.username)} · auto-updated daily</text>
+      <rect x="32" y="28" width="13" height="13" rx="3" fill="${palette.accent}"/>
+      <text x="55" y="41" font-size="19" font-weight="700" fill="${palette.text}">$ git push origin main</text>
+      <text x="${W - 32}" y="41" text-anchor="end" font-size="15.5" fill="${palette.secondary}">@${escapeXml(config.username)} · auto-updated daily</text>
     </g>
     ${progressRects}
     <g class="fade-in" style="animation-delay:2.05s">
-      <rect x="32" y="108" width="10" height="10" rx="2.5" fill="${palette.accentStrong}"/>
-      <text x="50" y="117" font-size="14" font-weight="700" fill="${palette.accent}">Everything up-to-date</text>
-      <text x="${W - 32}" y="117" text-anchor="end" font-size="12" fill="${palette.secondary}">[100%] 44/44 squares synced</text>
+      <rect x="32" y="114" width="12" height="12" rx="3" fill="${palette.accentStrong}"/>
+      <text x="52" y="125" font-size="17.5" font-weight="700" fill="${palette.accent}">Everything up-to-date</text>
+      <text x="${W - 32}" y="125" text-anchor="end" font-size="15" fill="${palette.secondary}">[100%] 44/44 squares synced</text>
     </g>
   `;
 

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="304" viewBox="0 0 1280 304" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="342" viewBox="0 0 1280 342" role="img">
   <style>
     @font-face {
       font-family: 'JetBrains Mono';
@@ -42,70 +42,70 @@
       }
       
     .branch-line {
-      stroke-dasharray: 150;
+      stroke-dasharray: 174;
       stroke-dashoffset: 0;
       animation: branchDraw 12s ease-out infinite both;
     }
     @keyframes branchDraw {
-      0% { stroke-dashoffset: 150; opacity: 0.4; }
+      0% { stroke-dashoffset: 174; opacity: 0.4; }
       18%, 86% { stroke-dashoffset: 0; opacity: 1; }
-      94%, 100% { stroke-dashoffset: 150; opacity: 0.3; }
+      94%, 100% { stroke-dashoffset: 174; opacity: 0.3; }
     }
   
     </style>
   
-      <rect x="0.75" y="0.75" width="1278.5" height="302.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+      <rect x="0.75" y="0.75" width="1278.5" height="340.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
       
     
     <g class="fade-in" style="animation-delay: 0.05s">
-      <rect x="30" y="27" width="11" height="11" rx="2.5" fill="#E1141A"/>
-      <text x="50" y="37" font-size="14" font-weight="700" fill="#1E0B0C">about</text>
-      <text x="113" y="37" font-size="12.5" fill="#7A5E5A">git log --graph</text>
+      <rect x="30" y="25" width="13" height="13" rx="3" fill="#E1141A"/>
+      <text x="52" y="38" font-size="18.5" font-weight="700" fill="#1E0B0C">about</text>
+      <text x="127" y="38" font-size="15.5" fill="#7A5E5A">git log --graph</text>
       
     </g>
   
-    <line class="branch-line" x1="56" y1="88" x2="56" y2="238" stroke="#E1141A" stroke-width="2.5" stroke-linecap="round"/>
+    <line class="branch-line" x1="56" y1="94" x2="56" y2="268" stroke="#E1141A" stroke-width="2.5" stroke-linecap="round"/>
     
         <g>
-          <rect class="sq-pop" x="50" y="82" width="12" height="12" rx="3" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5" style="animation-delay:0.20s"/>
+          <rect class="sq-pop" x="49" y="87" width="14" height="14" rx="3.5" fill="#FBF3EC" stroke="#E1141A" stroke-width="2.5" style="animation-delay:0.20s"/>
           <g class="fade-in" style="animation-delay:0.20s">
-            <text x="82" y="93" font-size="14" fill="#7A5E5A">c735089</text>
-            <text x="156" y="93" font-size="14" font-weight="700" fill="#E1141A">(HEAD -&gt; main)</text>
-            <text x="290" y="93" font-size="14.5" fill="#1E0B0C">building Multi-Agent Business Automation &amp; MCP workflows</text>
-            <text x="1244" y="93" text-anchor="end" font-size="13" fill="#7A5E5A">2026-12</text>
+            <text x="82" y="100" font-size="17" fill="#7A5E5A">c735089</text>
+            <text x="166" y="100" font-size="17" font-weight="700" fill="#E1141A">(HEAD -&gt; main)</text>
+            <text x="326" y="100" font-size="18.5" fill="#1E0B0C">building Multi-Agent Business Automation &amp; MCP workflows</text>
+            <text x="1246" y="100" text-anchor="end" font-size="16" fill="#7A5E5A">2026-12</text>
           </g>
         </g>
       
 
         <g>
-          <rect class="sq-pop" x="50" y="132" width="12" height="12" rx="3" fill="#E1141A" style="animation-delay:0.48s"/>
+          <rect class="sq-pop" x="49" y="145" width="14" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.48s"/>
           <g class="fade-in" style="animation-delay:0.48s">
-            <text x="82" y="143" font-size="14" fill="#7A5E5A">29b8760</text>
+            <text x="82" y="158" font-size="17" fill="#7A5E5A">29b8760</text>
             
-            <text x="162" y="143" font-size="14.5" fill="#1E0B0C">exploring GPU Kernel Fusion &amp; WebGL shader craft</text>
-            <text x="1244" y="143" text-anchor="end" font-size="13" fill="#7A5E5A">2026-11</text>
+            <text x="168" y="158" font-size="18.5" fill="#1E0B0C">exploring GPU Kernel Fusion &amp; WebGL shader craft</text>
+            <text x="1246" y="158" text-anchor="end" font-size="16" fill="#7A5E5A">2026-11</text>
           </g>
         </g>
       
 
         <g>
-          <rect class="sq-pop" x="50" y="182" width="12" height="12" rx="3" fill="#E1141A" style="animation-delay:0.76s"/>
+          <rect class="sq-pop" x="49" y="203" width="14" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.76s"/>
           <g class="fade-in" style="animation-delay:0.76s">
-            <text x="82" y="193" font-size="14" fill="#7A5E5A">2c55dce</text>
+            <text x="82" y="216" font-size="17" fill="#7A5E5A">2c55dce</text>
             
-            <text x="162" y="193" font-size="14.5" fill="#1E0B0C">shipped Adaptive Misinformation Detection &amp; AnatoLens AR</text>
-            <text x="1244" y="193" text-anchor="end" font-size="13" fill="#7A5E5A">2026-10</text>
+            <text x="168" y="216" font-size="18.5" fill="#1E0B0C">shipped Adaptive Misinformation Detection &amp; AnatoLens AR</text>
+            <text x="1246" y="216" text-anchor="end" font-size="16" fill="#7A5E5A">2026-10</text>
           </g>
         </g>
       
 
         <g>
-          <rect class="sq-pop" x="50" y="232" width="12" height="12" rx="3" fill="#E1141A" style="animation-delay:1.04s"/>
+          <rect class="sq-pop" x="49" y="261" width="14" height="14" rx="3.5" fill="#E1141A" style="animation-delay:1.04s"/>
           <g class="fade-in" style="animation-delay:1.04s">
-            <text x="82" y="243" font-size="14" fill="#7A5E5A">1bebd50</text>
+            <text x="82" y="274" font-size="17" fill="#7A5E5A">1bebd50</text>
             
-            <text x="162" y="243" font-size="14.5" fill="#1E0B0C">started building AI pipelines, ML models &amp; market systems</text>
-            <text x="1244" y="243" text-anchor="end" font-size="13" fill="#7A5E5A">2025-05</text>
+            <text x="168" y="274" font-size="18.5" fill="#1E0B0C">started building AI pipelines, ML models &amp; market systems</text>
+            <text x="1246" y="274" text-anchor="end" font-size="16" fill="#7A5E5A">2025-05</text>
           </g>
         </g>
       

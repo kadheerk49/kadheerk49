@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="244" viewBox="0 0 630 244" role="img">
   <style>
     @font-face {
       font-family: 'JetBrains Mono';
@@ -43,33 +43,33 @@
       
     </style>
   
-      <rect x="0.75" y="0.75" width="628.5" height="218.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="0.75" y="0.75" width="628.5" height="242.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
       
     <g class="fade-in" style="animation-delay:0.08s">
-      <rect x="28" y="26" width="14" height="14" rx="3.5" fill="#E1141A"/>
-      <text x="52" y="38.5" font-size="16" font-weight="700" fill="#FBF3EC">Adaptive-Misinformation-Detection</text>
-      <line x1="28" y1="56" x2="602" y2="56" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="28" y="92" font-size="14" fill="#A98F8B">Multi-layer NLP credibility scoring and SIR rumor</text>
-      <text x="28" y="116" font-size="14" fill="#A98F8B">propagation simulator.</text>
-      <rect x="28" y="172" width="12" height="12" rx="3" fill="#FF5A5E"/>
-      <text x="48" y="182" font-size="13" font-weight="700" fill="#FBF3EC">Python</text>
-      <text x="602" y="182" text-anchor="end" font-size="13" font-weight="700" fill="#E1141A">open -&gt;</text>
+      <rect x="28" y="27" width="14" height="14" rx="3.5" fill="#E1141A"/>
+      <text x="52" y="40" font-size="19.5" font-weight="700" fill="#FBF3EC">Adaptive-Misinformation-Detection</text>
+      <line x1="28" y1="58" x2="602" y2="58" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="28" y="94" font-size="17.5" fill="#A98F8B">Multi-layer NLP credibility scoring and SIR</text>
+      <text x="28" y="121" font-size="17.5" fill="#A98F8B">rumor propagation simulator.</text>
+      <rect x="28" y="194" width="13" height="13" rx="3" fill="#FF5A5E"/>
+      <text x="49" y="206" font-size="16" font-weight="700" fill="#FBF3EC">Python</text>
+      <text x="602" y="206" text-anchor="end" font-size="15.5" font-weight="700" fill="#E1141A">open -&gt;</text>
     </g>
-    <rect class="sq-pop" x="530" y="28" width="10" height="10" rx="2.5" fill="#5A0D12" style="animation-delay:0.10s"/><rect class="sq-pop" x="544" y="28" width="10" height="10" rx="2.5" fill="#9A1218" style="animation-delay:0.16s"/><rect class="sq-pop" x="558" y="28" width="10" height="10" rx="2.5" fill="#E1141A" style="animation-delay:0.22s"/><rect class="sq-pop" x="572" y="28" width="10" height="10" rx="2.5" fill="#FF5A5E" style="animation-delay:0.28s"/><rect class="sq-pop" x="586" y="28" width="10" height="10" rx="2.5" fill="#5A0D12" style="animation-delay:0.34s"/>
+    <rect class="sq-pop" x="532" y="29" width="10" height="10" rx="2.5" fill="#5A0D12" style="animation-delay:0.10s"/><rect class="sq-pop" x="546" y="29" width="10" height="10" rx="2.5" fill="#9A1218" style="animation-delay:0.16s"/><rect class="sq-pop" x="560" y="29" width="10" height="10" rx="2.5" fill="#E1141A" style="animation-delay:0.22s"/><rect class="sq-pop" x="574" y="29" width="10" height="10" rx="2.5" fill="#FF5A5E" style="animation-delay:0.28s"/><rect class="sq-pop" x="588" y="29" width="10" height="10" rx="2.5" fill="#5A0D12" style="animation-delay:0.34s"/>
     
         <g class="fade-in" style="animation-delay:0.28s">
-          <rect x="160" y="166" width="74.6" height="24" rx="6" fill="#201113" stroke="#3B2023" stroke-width="1"/>
-          <text x="197.3" y="182" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">PyTorch</text>
+          <rect x="166" y="186" width="83" height="28" rx="6" fill="#201113" stroke="#3B2023" stroke-width="1"/>
+          <text x="207.5" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#A98F8B">PyTorch</text>
         </g>
       
         <g class="fade-in" style="animation-delay:0.36s">
-          <rect x="242.6" y="166" width="113.6" height="24" rx="6" fill="#201113" stroke="#3B2023" stroke-width="1"/>
-          <text x="299.4" y="182" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">Hugging Face</text>
+          <rect x="257" y="186" width="128" height="28" rx="6" fill="#201113" stroke="#3B2023" stroke-width="1"/>
+          <text x="321" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#A98F8B">Hugging Face</text>
         </g>
       
         <g class="fade-in" style="animation-delay:0.44s">
-          <rect x="364.2" y="166" width="43.4" height="24" rx="6" fill="#201113" stroke="#3B2023" stroke-width="1"/>
-          <text x="385.9" y="182" text-anchor="middle" font-size="11.5" font-weight="700" fill="#A98F8B">NLP</text>
+          <rect x="393" y="186" width="47" height="28" rx="6" fill="#201113" stroke="#3B2023" stroke-width="1"/>
+          <text x="416.5" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#A98F8B">NLP</text>
         </g>
       
   

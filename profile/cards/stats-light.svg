@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="380" viewBox="0 0 630 380" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="390" viewBox="0 0 630 390" role="img">
   <style>
     @font-face {
       font-family: 'JetBrains Mono';
@@ -54,94 +54,94 @@
   
     </style>
   
-      <rect x="0.75" y="0.75" width="628.5" height="378.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+      <rect x="0.75" y="0.75" width="628.5" height="388.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
       
     
     <g class="fade-in" style="animation-delay: 0.05s">
-      <rect x="30" y="27" width="11" height="11" rx="2.5" fill="#E1141A"/>
-      <text x="50" y="37" font-size="14" font-weight="700" fill="#1E0B0C">stats</text>
-      <text x="113" y="37" font-size="12.5" fill="#7A5E5A">1 follower</text>
+      <rect x="30" y="25" width="13" height="13" rx="3" fill="#E1141A"/>
+      <text x="52" y="38" font-size="18.5" font-weight="700" fill="#1E0B0C">stats</text>
+      <text x="127" y="38" font-size="15.5" fill="#7A5E5A">1 follower</text>
       
     </g>
   
     
         <g>
-          <rect class="block-drop" x="55" y="304" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.15s"/>
-          <rect class="block-drop" x="55" y="284" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.23s"/>
-          <rect class="block-drop" x="55" y="264" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.31s"/>
-          <rect class="block-drop" x="55" y="244" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.39s"/>
-          <rect class="block-drop" x="55" y="224" width="64" height="16" rx="4" fill="#E1141A" style="animation-delay:0.47s"/>
-          <rect class="block-drop" x="55" y="204" width="64" height="16" rx="4" fill="#E1141A" style="animation-delay:0.55s"/>
-          <rect class="block-drop" x="55" y="184" width="64" height="16" rx="4" fill="#E1141A" style="animation-delay:0.63s"/>
-          <rect x="55" y="164" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="55" y="144" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="55" y="124" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <text class="fade-in" x="87" y="174" text-anchor="middle" font-size="17" font-weight="700" fill="#1E0B0C" style="animation-delay:0.81s">119</text>
-          <text x="87" y="346" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7A5E5A">Commits</text>
+          <rect class="block-drop" x="55" y="310" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.15s"/>
+          <rect class="block-drop" x="55" y="290" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.23s"/>
+          <rect class="block-drop" x="55" y="270" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.31s"/>
+          <rect class="block-drop" x="55" y="250" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.39s"/>
+          <rect class="block-drop" x="55" y="230" width="64" height="16" rx="4" fill="#E1141A" style="animation-delay:0.47s"/>
+          <rect class="block-drop" x="55" y="210" width="64" height="16" rx="4" fill="#E1141A" style="animation-delay:0.55s"/>
+          <rect class="block-drop" x="55" y="190" width="64" height="16" rx="4" fill="#E1141A" style="animation-delay:0.63s"/>
+          <rect x="55" y="170" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="55" y="150" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="55" y="130" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <text class="fade-in" x="87" y="178" text-anchor="middle" font-size="22" font-weight="700" fill="#1E0B0C" style="animation-delay:0.81s">117</text>
+          <text x="87" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#7A5E5A">Commits</text>
         </g>
       
 
         <g>
-          <rect class="block-drop" x="169" y="304" width="64" height="16" rx="4" fill="#F1E2DD" style="animation-delay:0.29s"/>
-          <rect x="169" y="284" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="169" y="264" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="169" y="244" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="169" y="224" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="169" y="204" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="169" y="184" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="169" y="164" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="169" y="144" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="169" y="124" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <text class="fade-in" x="201" y="294" text-anchor="middle" font-size="17" font-weight="700" fill="#1E0B0C" style="animation-delay:0.47s">0</text>
-          <text x="201" y="346" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7A5E5A">PRs</text>
+          <rect class="block-drop" x="169" y="310" width="64" height="16" rx="4" fill="#F1E2DD" style="animation-delay:0.29s"/>
+          <rect x="169" y="290" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="169" y="270" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="169" y="250" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="169" y="230" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="169" y="210" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="169" y="190" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="169" y="170" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="169" y="150" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="169" y="130" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <text class="fade-in" x="201" y="298" text-anchor="middle" font-size="22" font-weight="700" fill="#1E0B0C" style="animation-delay:0.47s">0</text>
+          <text x="201" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#7A5E5A">PRs</text>
         </g>
       
 
         <g>
-          <rect class="block-drop" x="283" y="304" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.43s"/>
-          <rect class="block-drop" x="283" y="284" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.51s"/>
-          <rect class="block-drop" x="283" y="264" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.59s"/>
-          <rect class="block-drop" x="283" y="244" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.67s"/>
-          <rect class="block-drop" x="283" y="224" width="64" height="16" rx="4" fill="#E1141A" style="animation-delay:0.75s"/>
-          <rect x="283" y="204" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="283" y="184" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="283" y="164" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="283" y="144" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="283" y="124" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <text class="fade-in" x="315" y="214" text-anchor="middle" font-size="17" font-weight="700" fill="#1E0B0C" style="animation-delay:0.93s">24</text>
-          <text x="315" y="346" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7A5E5A">Issues</text>
+          <rect class="block-drop" x="283" y="310" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.43s"/>
+          <rect class="block-drop" x="283" y="290" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.51s"/>
+          <rect class="block-drop" x="283" y="270" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.59s"/>
+          <rect class="block-drop" x="283" y="250" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.67s"/>
+          <rect class="block-drop" x="283" y="230" width="64" height="16" rx="4" fill="#E1141A" style="animation-delay:0.75s"/>
+          <rect x="283" y="210" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="283" y="190" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="283" y="170" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="283" y="150" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="283" y="130" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <text class="fade-in" x="315" y="218" text-anchor="middle" font-size="22" font-weight="700" fill="#1E0B0C" style="animation-delay:0.93s">24</text>
+          <text x="315" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#7A5E5A">Issues</text>
         </g>
       
 
         <g>
-          <rect class="block-drop" x="397" y="304" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.57s"/>
-          <rect class="block-drop" x="397" y="284" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.65s"/>
-          <rect x="397" y="264" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="397" y="244" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="397" y="224" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="397" y="204" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="397" y="184" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="397" y="164" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="397" y="144" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="397" y="124" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <text class="fade-in" x="429" y="274" text-anchor="middle" font-size="17" font-weight="700" fill="#1E0B0C" style="animation-delay:0.83s">2</text>
-          <text x="429" y="346" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7A5E5A">Stars</text>
+          <rect class="block-drop" x="397" y="310" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.57s"/>
+          <rect class="block-drop" x="397" y="290" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.65s"/>
+          <rect x="397" y="270" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="397" y="250" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="397" y="230" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="397" y="210" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="397" y="190" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="397" y="170" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="397" y="150" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="397" y="130" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <text class="fade-in" x="429" y="278" text-anchor="middle" font-size="22" font-weight="700" fill="#1E0B0C" style="animation-delay:0.83s">2</text>
+          <text x="429" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#7A5E5A">Stars</text>
         </g>
       
 
         <g>
-          <rect class="block-drop" x="511" y="304" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.71s"/>
-          <rect class="block-drop" x="511" y="284" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.79s"/>
-          <rect class="block-drop" x="511" y="264" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.87s"/>
-          <rect x="511" y="244" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="511" y="224" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="511" y="204" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="511" y="184" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="511" y="164" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="511" y="144" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <rect x="511" y="124" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <text class="fade-in" x="543" y="254" text-anchor="middle" font-size="17" font-weight="700" fill="#1E0B0C" style="animation-delay:1.05s">6</text>
-          <text x="543" y="346" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7A5E5A">Repos</text>
+          <rect class="block-drop" x="511" y="310" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.71s"/>
+          <rect class="block-drop" x="511" y="290" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.79s"/>
+          <rect class="block-drop" x="511" y="270" width="64" height="16" rx="4" fill="#F08A80" style="animation-delay:0.87s"/>
+          <rect x="511" y="250" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="511" y="230" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="511" y="210" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="511" y="190" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="511" y="170" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="511" y="150" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <rect x="511" y="130" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
+          <text class="fade-in" x="543" y="258" text-anchor="middle" font-size="22" font-weight="700" fill="#1E0B0C" style="animation-delay:1.05s">5</text>
+          <text x="543" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#7A5E5A">Repos</text>
         </g>
       
   
