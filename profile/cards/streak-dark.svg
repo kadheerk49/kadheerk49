@@ -464,7 +464,7 @@
         <g class="fade-in" style="animation-delay:0.35s">
           <rect x="884" y="76" width="364" height="70" rx="10" fill="#201113" stroke="#2E1A1C" stroke-width="1"/>
           <text x="900" y="100" font-size="14" font-weight="700" fill="#A98F8B">Total Contributions</text>
-          <text x="900" y="128" font-size="22.5" font-weight="700" fill="#FBF3EC">145</text>
+          <text x="900" y="128" font-size="22.5" font-weight="700" fill="#FBF3EC">149</text>
           <text x="1234" y="126" text-anchor="end" font-size="13" fill="#A98F8B">Last 12 months</text>
         </g>
       
