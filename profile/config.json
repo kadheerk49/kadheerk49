@@ -1,0 +1,121 @@
+{
+  "username": "kadheerk49",
+  "shortName": "KADHEER",
+  "nameStyle": "6x9",
+  "role": "AI Agents, Data Pipelines & Intelligent Automation",
+  "location": "Tamil Nadu, India",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "circleMaskRadius": 0.415,
+    "crop": {
+      "left": 0.17,
+      "top": 0.13,
+      "width": 0.64,
+      "height": 0.64
+    }
+  },
+  "about": [
+    {
+      "message": "building Multi-Agent Business Automation & MCP workflows",
+      "date": "2026-12"
+    },
+    {
+      "message": "exploring GPU Kernel Fusion & WebGL shader craft",
+      "date": "2026-11"
+    },
+    {
+      "message": "shipped Adaptive Misinformation Detection & AnatoLens AR",
+      "date": "2026-10"
+    },
+    {
+      "message": "started building AI pipelines, ML models & market systems",
+      "date": "2025-05"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "Hugging Face", "icon": "huggingface" },
+    { "name": "n8n", "icon": "n8n" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "CUDA", "icon": "nvidia" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "Adaptive-Misinformation-Detection",
+      "url": "https://github.com/kadheerk49/Adaptive-Misinformation-Detection",
+      "description": "Multi-layer NLP credibility scoring and SIR rumor propagation simulator.",
+      "language": "Python",
+      "tags": ["PyTorch", "Hugging Face", "NLP"]
+    },
+    {
+      "name": "AnatoLens",
+      "url": "https://github.com/kadheerk49/AnatoLens",
+      "description": "Markerless ARCore mobile dissection platform with an offline LLM tutor.",
+      "language": "Kotlin",
+      "tags": ["ARCore", "Kotlin", "LLM"]
+    },
+    {
+      "name": "KVR-PORTFOLIO",
+      "url": "https://github.com/kadheerk49/KVR-PORTFOLIO",
+      "description": "Interactive 3D portfolio with custom GLSL shaders and physics-tuned UI.",
+      "language": "TypeScript",
+      "tags": ["React", "TypeScript", "WebGL"]
+    },
+    {
+      "name": "n8n-heroku",
+      "url": "https://github.com/kadheerk49/n8n-heroku",
+      "description": "Self-hosted n8n deployment pipeline for AI workflow orchestration.",
+      "language": "Shell",
+      "tags": ["n8n", "Docker", "Automation"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/kadheerk49",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kadheer-vel-raj-3419b2381/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Telegram",
+      "url": "https://t.me/skull_420",
+      "icon": "telegram"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:kadheerk49@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
