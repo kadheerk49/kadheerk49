@@ -76,7 +76,7 @@
           <rect x="55" y="164" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
           <rect x="55" y="144" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
           <rect x="55" y="124" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <text class="fade-in" x="87" y="174" text-anchor="middle" font-size="17" font-weight="700" fill="#1E0B0C" style="animation-delay:0.81s">117</text>
+          <text class="fade-in" x="87" y="174" text-anchor="middle" font-size="17" font-weight="700" fill="#1E0B0C" style="animation-delay:0.81s">118</text>
           <text x="87" y="346" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7A5E5A">Commits</text>
         </g>
       
@@ -140,7 +140,7 @@
           <rect x="511" y="164" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
           <rect x="511" y="144" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
           <rect x="511" y="124" width="64" height="16" rx="4" fill="#F1E2DD" opacity="0.28"/>
-          <text class="fade-in" x="543" y="254" text-anchor="middle" font-size="17" font-weight="700" fill="#1E0B0C" style="animation-delay:1.05s">5</text>
+          <text class="fade-in" x="543" y="254" text-anchor="middle" font-size="17" font-weight="700" fill="#1E0B0C" style="animation-delay:1.05s">6</text>
           <text x="543" y="346" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7A5E5A">Repos</text>
         </g>
       
