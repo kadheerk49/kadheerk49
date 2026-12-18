@@ -452,6 +452,7 @@
     <rect class="sq-pop" x="840" y="139" width="12" height="12" rx="2.5" fill="#F1E2DD" style="animation-delay:1.04s"/>
     <rect class="sq-pop" x="840" y="154.5" width="12" height="12" rx="2.5" fill="#F08A80" style="animation-delay:1.05s"/>
     <rect class="sq-pop" x="840" y="170" width="12" height="12" rx="2.5" fill="#F1E2DD" style="animation-delay:1.06s"/>
+    <rect class="sq-pop" x="840" y="185.5" width="12" height="12" rx="2.5" fill="#F1E2DD" style="animation-delay:1.07s"/>
     
     <g class="fade-in" style="animation-delay:0.4s">
       <text x="34" y="244.5" font-size="14" fill="#7A5E5A">Less</text>
@@ -473,8 +474,8 @@
         <g class="fade-in" style="animation-delay:0.57s">
           <rect x="884" y="156" width="364" height="70" rx="10" fill="#F3E6DE" stroke="#EAD3CC" stroke-width="1"/>
           <text x="900" y="180" font-size="14" font-weight="700" fill="#7A5E5A">Current Streak</text>
-          <text x="900" y="208" font-size="22.5" font-weight="700" fill="#1E0B0C">1 day</text>
-          <text x="1234" y="206" text-anchor="end" font-size="13" fill="#7A5E5A">Dec 16, 2026</text>
+          <text x="900" y="208" font-size="22.5" font-weight="700" fill="#1E0B0C">0 days</text>
+          <text x="1234" y="206" text-anchor="end" font-size="13" fill="#7A5E5A">No active streak</text>
         </g>
       
 
