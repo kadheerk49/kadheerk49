@@ -453,6 +453,7 @@
     <rect class="sq-pop" x="840" y="154.5" width="12" height="12" rx="2.5" fill="#9A1218" style="animation-delay:1.05s"/>
     <rect class="sq-pop" x="840" y="170" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.06s"/>
     <rect class="sq-pop" x="840" y="185.5" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.07s"/>
+    <rect class="sq-pop" x="840" y="201" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.08s"/>
     
     <g class="fade-in" style="animation-delay:0.4s">
       <text x="34" y="244.5" font-size="14" fill="#A98F8B">Less</text>
