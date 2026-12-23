@@ -451,6 +451,7 @@
     <rect class="sq-pop" x="840" y="108" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.02s"/>
     <rect class="sq-pop" x="840" y="123.5" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.03s"/>
     <rect class="sq-pop" x="840" y="139" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.04s"/>
+    <rect class="sq-pop" x="840" y="154.5" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.05s"/>
     
     <g class="fade-in" style="animation-delay:0.4s">
       <text x="34" y="244.5" font-size="14" fill="#A98F8B">Less</text>
