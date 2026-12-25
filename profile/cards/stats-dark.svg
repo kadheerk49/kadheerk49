@@ -82,8 +82,8 @@
       
 
         <g>
-          <rect class="block-drop" x="169" y="310" width="64" height="16" rx="4" fill="#24100F" style="animation-delay:0.29s"/>
-          <rect x="169" y="290" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
+          <rect class="block-drop" x="169" y="310" width="64" height="16" rx="4" fill="#9A1218" style="animation-delay:0.29s"/>
+          <rect class="block-drop" x="169" y="290" width="64" height="16" rx="4" fill="#9A1218" style="animation-delay:0.37s"/>
           <rect x="169" y="270" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
           <rect x="169" y="250" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
           <rect x="169" y="230" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
@@ -92,7 +92,7 @@
           <rect x="169" y="170" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
           <rect x="169" y="150" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
           <rect x="169" y="130" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
-          <text class="fade-in" x="201" y="298" text-anchor="middle" font-size="22" font-weight="700" fill="#FBF3EC" style="animation-delay:0.47s">0</text>
+          <text class="fade-in" x="201" y="278" text-anchor="middle" font-size="22" font-weight="700" fill="#FBF3EC" style="animation-delay:0.55s">1</text>
           <text x="201" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#A98F8B">PRs</text>
         </g>
       
@@ -108,7 +108,7 @@
           <rect x="283" y="170" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
           <rect x="283" y="150" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
           <rect x="283" y="130" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
-          <text class="fade-in" x="315" y="218" text-anchor="middle" font-size="22" font-weight="700" fill="#FBF3EC" style="animation-delay:0.93s">25</text>
+          <text class="fade-in" x="315" y="218" text-anchor="middle" font-size="22" font-weight="700" fill="#FBF3EC" style="animation-delay:0.93s">26</text>
           <text x="315" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#A98F8B">Issues</text>
         </g>
       
@@ -140,7 +140,7 @@
           <rect x="511" y="170" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
           <rect x="511" y="150" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
           <rect x="511" y="130" width="64" height="16" rx="4" fill="#24100F" opacity="0.28"/>
-          <text class="fade-in" x="543" y="258" text-anchor="middle" font-size="22" font-weight="700" fill="#FBF3EC" style="animation-delay:1.05s">6</text>
+          <text class="fade-in" x="543" y="258" text-anchor="middle" font-size="22" font-weight="700" fill="#FBF3EC" style="animation-delay:1.05s">7</text>
           <text x="543" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#A98F8B">Repos</text>
         </g>
       

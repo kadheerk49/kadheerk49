@@ -453,6 +453,7 @@
     <rect class="sq-pop" x="840" y="139" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.04s"/>
     <rect class="sq-pop" x="840" y="154.5" width="12" height="12" rx="2.5" fill="#5A0D12" style="animation-delay:1.05s"/>
     <rect class="sq-pop" x="840" y="170" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.06s"/>
+    <rect class="sq-pop" x="840" y="185.5" width="12" height="12" rx="2.5" fill="#5A0D12" style="animation-delay:1.07s"/>
     
     <g class="fade-in" style="animation-delay:0.4s">
       <text x="34" y="244.5" font-size="14" fill="#A98F8B">Less</text>
@@ -466,7 +467,7 @@
         <g class="fade-in" style="animation-delay:0.35s">
           <rect x="884" y="76" width="364" height="70" rx="10" fill="#201113" stroke="#2E1A1C" stroke-width="1"/>
           <text x="900" y="100" font-size="14" font-weight="700" fill="#A98F8B">Total Contributions</text>
-          <text x="900" y="128" font-size="22.5" font-weight="700" fill="#FBF3EC">154</text>
+          <text x="900" y="128" font-size="22.5" font-weight="700" fill="#FBF3EC">157</text>
           <text x="1234" y="126" text-anchor="end" font-size="13" fill="#A98F8B">Last 12 months</text>
         </g>
       
@@ -475,7 +476,7 @@
           <rect x="884" y="156" width="364" height="70" rx="10" fill="#201113" stroke="#2E1A1C" stroke-width="1"/>
           <text x="900" y="180" font-size="14" font-weight="700" fill="#A98F8B">Current Streak</text>
           <text x="900" y="208" font-size="22.5" font-weight="700" fill="#FBF3EC">1 day</text>
-          <text x="1234" y="206" text-anchor="end" font-size="13" fill="#A98F8B">Dec 23, 2026</text>
+          <text x="1234" y="206" text-anchor="end" font-size="13" fill="#A98F8B">Dec 25, 2026</text>
         </g>
       
 
